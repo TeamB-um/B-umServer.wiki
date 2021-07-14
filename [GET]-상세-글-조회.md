@@ -28,14 +28,13 @@
             "category": {
                 "_id": "60ed7b10e175548e7015aec1",
                 "name": "개인",
-                "user_id": "60ed7b0ee175548e7015aeb5",
                 "index": 5,
                 "count": 1,
                 "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/5-1.png",
                 "created_date": "2021-07-13T20:37:52.320Z"
             },
             "created_date": "2021-07-13T20:42:46.212Z",
-            "category_id": "60ed7b10e175548e7015aec1",
+   
         }
        ]
     }
