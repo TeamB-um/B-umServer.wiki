@@ -1,5 +1,7 @@
 # Token
 - x-auth-toekn : 로그인 시마다 발급되는 jwt token
+- url : http://3.36.92.162:5000/ => 석현 서버 통신 서버 업뎃가능
+
 
 > ## User
 - [[POST] 회원가입/로그인](https://github.com/TeamB-um/B-umServer/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
