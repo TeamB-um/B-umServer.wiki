@@ -23,7 +23,8 @@
 
     "success": true,
     //조회한 글의 데이터
-    "writing": [
+    "data" : {
+        "writing": [
         {
 	    //조회한 글의 document ID
             "_id": "60eb9349615269725c7468e0",
@@ -80,6 +81,7 @@
         }
         
     ]
+  }
 }
 ```
 
