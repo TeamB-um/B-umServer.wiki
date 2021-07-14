@@ -19,7 +19,8 @@
 {
     "success": true,
     "data": {
-        "writing": {
+        "writing": [
+            {
             "_id": "60ed7c36e175548e7015aecd",
             "title": "개인1",
             "text": "개인1",
@@ -36,6 +37,7 @@
             "created_date": "2021-07-13T20:42:46.212Z",
             "category_id": "60ed7b10e175548e7015aec1",
         }
+       ]
     }
 }
 ```
