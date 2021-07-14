@@ -5,14 +5,14 @@
 ![](https://github.com/TeamB-um/B-umServer/blob/main/home.JPG)
 
 ### Request Header
-```
+``` json
 {
         "x-auth-token": "eyJhbGciOiJIUzI1NiIsInR5cCI6Ikp"
 }
 ```
 
 ### Request body
-```
+``` json
 {
 	//user 식별을 위한 디바이스 ID
 	"device_id" : "abc123"
@@ -20,7 +20,7 @@
 ```
 
 ### Respond Body #1 앱 첫 접속 시
-```
+``` json
 {
     "status" : 200,
     "success": true,
@@ -31,7 +31,7 @@
 ```
 
 ### Respond Body #2 앱 접속 이력 있을 시
-```
+``` json
 {
     "status" : 200,
     "success": true,
