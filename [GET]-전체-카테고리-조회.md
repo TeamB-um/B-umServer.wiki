@@ -17,7 +17,7 @@
     "status" : 200,
     "success": true,
     "data": {
-        "categories": [
+        "category": [
             {
                 "_id": "60ed480fbdb0953390d1ae5e",
                 "name": "취업",
