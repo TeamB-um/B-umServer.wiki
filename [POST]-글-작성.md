@@ -31,6 +31,7 @@
 {
     "success": true,
     //조회한 글의 데이터
+    "data" : {
     "writing": [
         {
 	    //조회한 글의 document ID
@@ -88,6 +89,7 @@
         }
         
     ]
+}
 }
 ```
 
