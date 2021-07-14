@@ -85,22 +85,19 @@
 }
 ```
 
-### Fail #1 내부 서버 오류
+### Fail #1 내부 서버 오류 /status : 500
 ``` json
 {
-	//실패 status (통신 실패)
-    	"status" : 500,
+
 	"success": false,
 	//실패 원인 메세지
 	"msg": "서버 오류"
 }
 ```
 
-### Fail #2 잘못된 요청
+### Fail #2 잘못된 요청 / status : 400
 ``` json
 {
-	//실패 status (해당 user에 대한 collection이 존재하지 않음)
-	"status" : 400,
 	"success": false,
 	//실패 원인 메세지
         "msg": "유저에 해당하는 카테고리 id가 아님"
