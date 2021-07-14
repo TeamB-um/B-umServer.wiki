@@ -1,6 +1,6 @@
 |  <center>메소드</center> |  <center>경로</center> |  <center> 설명 </center> |
 |:--------:|:--------:|:--------:|
-| <center>**PATCH**</center> | <center>/categories</center> | <center>카테고리 이름 수정</center> |
+| <center>**PATCH**</center> | <center>/categories/:category_id</center> | <center>카테고리 이름 수정</center> |
 
 ![](https://github.com/TeamB-um/B-umServer/blob/main/trash_patch.JPG)
 
