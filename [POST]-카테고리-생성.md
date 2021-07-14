@@ -86,12 +86,26 @@
 ```
 
 
-### Fail #1 내부 서버 오류
+### Fail #1 내부 서버 오류 /status : 500
 ``` json
 {
-    //실패 status (저장 실패)
-    "status" : 500
     "success": false,
     "message": "서버 오류"
+}
+```
+
+### Fail #2 내부 서버 오류 /status : 500
+``` json
+{
+    "success": false,
+    "message": "서버 오류"
+}
+```
+
+### Fail #1 카테고리 8개 초과 /status : 405
+``` json
+{
+    "success": false,
+    "message": "카테고리 8개 초과"
 }
 ```
