@@ -15,9 +15,9 @@
 - start_date, end_date : 글 작성 기간 필터
 - category_ids : 글 카테고리 필터
 
-### Respond Body
+### Respond Body status : 200
 ``` json
-//writings ID가 주어지지 않았으므로 전체글 or 필터링 조회 status : 200
+//writings ID가 주어지지 않았으므로 전체글 or 필터링 조회
 
 {
 
