@@ -26,7 +26,7 @@
         "category": [
             {
                 "_id": "60ed480fbdb0953390d1ae5e",
-                "name": "취업",
+                "name": "인간",
                 "index": 0,
                 "count": 0,
                 "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/0-0.png",
@@ -74,7 +74,7 @@
             },
             {
                 "_id": "60ed4b22cd60e241cc4ddcf4",
-                "name": "인간",
+                "name": "인간12",
                 "index": 6,
                 "count": 0,
                 "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/6-0.png",
