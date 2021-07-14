@@ -1,6 +1,6 @@
 |  <center>메소드</center> |  <center>경로</center> |  <center> 설명 </center> |
 |:--------:|:--------:|:--------:|
-| <center>**POST**</center> | <center>/writings</center> | <center>글 작성</center> |
+| <center>**DELETE**</center> | <center>/writings</center> | <center>글 삭제</center> |
 
 ![](https://github.com/TeamB-um/B-umServer/blob/main/write_del.JPG)
 
