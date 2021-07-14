@@ -14,7 +14,7 @@
 ### Request Query
 - writing_id :  상세 조회할 글 아이디
 
-### Respond Body
+### Respond Body /status  200
 ``` json
 {
     "success": true,
@@ -41,11 +41,10 @@
 }
 ```
 
-### Fail #1 내부 서버 오류
+### Fail #1 내부 서버 오류  /status 500
 ``` json
 {
-	//실패 status (통신 실패)
-    	"status" : 500,
+	
 	"success": false,
 	//실패 원인 메세지
 	"msg": "서버 오류"
