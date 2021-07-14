@@ -1,6 +1,6 @@
 |  <center>메소드</center> |  <center>경로</center> |  <center> 설명 </center> |
 |:--------:|:--------:|:--------:|
-| <center>**GET**</center> | <center>/writings</center> | <center>전체 글 조회</center> |
+| <center>**GET**</center> | <center>/writings/:writings_id</center> | <center>상세 글 조회</center> |
 
 ![](https://github.com/TeamB-um/B-umServer/blob/main/write_2.JPG)
 
