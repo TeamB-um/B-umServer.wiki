@@ -11,10 +11,9 @@
 }
 ```
 
-### Respond Body
+### Respond Body / status :200
 ``` json
 {
-    "status" : 200,
     "success": true,
     "data": {
         "category": [
@@ -79,11 +78,9 @@
 }
 ```
 
-### Fail #1 내부 서버 오류
+### Fail #1 내부 서버 오류 / status 500
 ``` json
 {
-	//실패 status (통신 실패)
-    	"status" : 500,
 	"success": false,
 	//실패 원인 메세지
 	"msg": "서버 오류"
