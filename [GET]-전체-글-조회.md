@@ -17,11 +17,10 @@
 
 ### Respond Body
 ``` json
-//writings ID가 주어지지 않았으므로 전체글 or 필터링 조회
+//writings ID가 주어지지 않았으므로 전체글 or 필터링 조회 status : 200
 
 {
-    //성공 status (조회 성공)
-    "status" : 200,
+
     "success": true,
     //조회한 글의 데이터
     "writings": [
