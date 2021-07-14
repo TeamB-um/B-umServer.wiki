@@ -11,10 +11,6 @@
 }
 ```
 
-### Request Query
-- start_date, end_date : 글 작성 기간 필터
-- category_ids : 글 카테고리 필터
-
 ### Respond Body
 ``` json
 {
