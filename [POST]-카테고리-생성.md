@@ -94,15 +94,8 @@
 }
 ```
 
-### Fail #2 내부 서버 오류 /status : 500
-``` json
-{
-    "success": false,
-    "message": "서버 오류"
-}
-```
 
-### Fail #1 카테고리 8개 초과 /status : 405
+### Fail #2 카테고리 8개 초과 /status : 405
 ``` json
 {
     "success": false,
