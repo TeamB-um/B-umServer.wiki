@@ -11,6 +11,9 @@
 }
 ```
 
+### Request Params
+"category_id" : 삭제하고 싶은 카테고리 id 
+
 
 
 ### Respond Body / status :204
