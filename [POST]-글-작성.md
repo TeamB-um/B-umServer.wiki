@@ -77,3 +77,13 @@
     }
 }
 ```
+
+### Fail #1 내부 서버 오류
+``` json
+{
+    //실패 status (저장 실패)
+    "status" : 500
+    "success": false,
+    "message": "서버 오류"
+}
+```
