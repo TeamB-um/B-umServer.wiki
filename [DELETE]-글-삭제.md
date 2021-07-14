@@ -15,7 +15,7 @@
 - ids : 삭제하고자 하는 wiritng의 id 배열
 
 
-### Request Body / status : 204
+### Request Body / status : 204 (삭제 후 남은 뷰)
 ``` json
 {
     "success": true,
