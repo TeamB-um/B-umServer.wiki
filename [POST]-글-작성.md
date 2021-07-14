@@ -29,7 +29,7 @@
 ``` json
 {
     "status" :201,
-		"success": true,
+    "success": true,
     "data": {
         "writing": {
             "_id": "60ed6dacd467195564bc6997",
@@ -55,7 +55,7 @@
 ``` json
 {
     "status" :201,
-		"success": true,
+    "success": true,
     "data": {
         "trash": {
             "_id": "60ed6e5ad467195564bc699f",
