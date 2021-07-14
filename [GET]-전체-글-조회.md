@@ -50,13 +50,13 @@
                 "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/1-1.png",
                 //조회한 글의 카테고리가 생성된 날짜
 		"created_date": "2021-07-12T09:46:03.466Z",
-                "__v": 0
+               
             },
 	    //조회한 글이 작성된 날짜
             "created_date": "2021-07-12T09:56:41.926Z",
 	    //조회한 글이 속한 카테고리의 document ID 
             "category_id": "60eb90writingresultcb615269725c7468ba",
-            "__v": 0
+         
         },
         {
 	    //조회한 글의 document ID
@@ -83,24 +83,22 @@
                 "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/1-1.png",
                 //조회한 글의 카테고리가 생성된 날짜
 		"created_date": "2021-07-12T09:46:03.466Z",
-                "__v": 0
+               
             },
 	    //조회한 글이 작성된 날짜
             "created_date": "2021-07-12T09:56:41.926Z",
 	    //조회한 글이 속한 카테고리의 document ID 
             "category_id": "60eb90writingresultcb615269725c7468ba",
-            "__v": 0
+      
         }
         
     ]
 }
 ```
 
-### Fail #1 내부 서버 오류
+### Fail #1 내부 서버 오류 status : 500
 ``` json
 {
-	//실패 status (통신 실패)
-    	"status" : 500,
 	"success": false,
 	//실패 원인 메세지
 	"msg": "서버 오류"
