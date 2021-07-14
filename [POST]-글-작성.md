@@ -25,64 +25,77 @@
 }
 ```
 
-### Respond Body #1 보관함으로 가는 경우
+### Respond Body #1 보관함으로 가는 경우 / status : 201
 ``` json
+
 {
-    "status" :201,
     "success": true,
-    "data": {
-        "writing": {
-            "_id": "60ed6dacd467195564bc6997",
-            "title": "인간123",
-            "text": "인간123",
+    //조회한 글의 데이터
+    "writings": [
+        {
+	    //조회한 글의 document ID
+            "_id": "60eb9349615269725c7468e0",
+	    //조회한 글의 제목
+            "title": "학업1",
+	    //조회한 글의 내용
+            "text": "학업1",
+	    //조회한 글의 카테고리
             "category": {
-                "_id": "60ed480fbdb0953390d1ae62",
-                "name": "인간관계",
-                "user_id": "60ed480fbdb0953390d1ae5c",
-                "index": 2,
-                "count": 2,
-                "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/2-2.png",
-                "created_date": "2021-07-13T17:00:15.619Z"
+		//조회한 글이 속한 카테고리의 document ID
+                "_id": "60eb90cb615269725c7468ba",
+		//조회한 글이 속한 카테고리의 이름
+                "name": "학업",
+	        //조회한 글이 속한 카테고리의 인덱스(몇번째 카테고리인지)
+                "index": 1,
+		//조회한 글이 속한 카테고리의 글 개수
+                "count": 1,
+	        //조회한 글의 카테고리의 시그니처 컬러와 이미지
+                "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/1-1.png",
+                //조회한 글의 카테고리가 생성된 날짜
+		"created_date": "2021-07-12T09:46:03.466Z",
+               
             },
-            "created_date": "2021-07-13T19:40:44.268Z",
-            "category_id": "60ed480fbdb0953390d1ae62"
+	    //조회한 글이 작성된 날짜
+            "created_date": "2021-07-12T09:56:41.926Z"
+         
+        },
+        {
+	    //조회한 글의 document ID
+            "_id": "60eb9349615269725c7468e0",
+	    //조회한 글의 제목
+            "title": "학업1",
+	    //조회한 글의 내용
+            "text": "학업1",
+	    //조회한 글의 카테고리
+            "category": {
+		//조회한 글이 속한 카테고리의 document ID
+                "_id": "60eb90cb615269725c7468ba",
+		//조회한 글이 속한 카테고리의 이름
+                "name": "학업",
+	        //조회한 글이 속한 카테고리의 인덱스(몇번째 카테고리인지)
+                "index": 1,
+		//조회한 글이 속한 카테고리의 글 개수
+                "count": 1,
+	        //조회한 글의 카테고리의 시그니처 컬러와 이미지
+                "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/1-1.png",
+                //조회한 글의 카테고리가 생성된 날짜
+		"created_date": "2021-07-12T09:46:03.466Z",
+               
+            },
+	    //조회한 글이 작성된 날짜
+            "created_date": "2021-07-12T09:56:41.926Z",
+      
         }
-    }
+        
+    ]
 }
 ```
 
-### Respond Body #2 휴지통으로 가는 경우
-``` json
-{
-    "status" :201,
-    "success": true,
-    "data": {
-        "trash": {
-            "_id": "60ed6e5ad467195564bc699f",
-            "title": "인간1234",
-            "text": "인간1234",
-            "category": {
-                "_id": "60ed480fbdb0953390d1ae62",
-                "name": "인간관계",
-                "user_id": "60ed480fbdb0953390d1ae5c",
-                "index": 2,
-                "count": 3,
-                "img": "https://soptseminar5test.s3.ap-northeast-2.amazonaws.com/2-3.png",
-                "created_date": "2021-07-13T17:00:15.619Z"
-            },
-            "created_date": "2021-07-13T19:43:38.322Z",
-            "category_id": "60ed480fbdb0953390d1ae62",
-            "delpeiod": 3
-        }
-    }
-}
-```
 
-### Fail #1 내부 서버 오류
+### Fail #1 내부 서버 오류 / status : 500
 ``` json
 {
-    //실패 status (저장 실패)
-    "status" : 500
+
     "success": false,
     "message": "서버 오류"
 }
