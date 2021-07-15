@@ -4,6 +4,8 @@
 
 ![](https://github.com/TeamB-um/B-umServer/blob/main/write_1.JPG)
 
+### url 방식 /writings?start_date=2021-07-15&end_date=2021-07-16&category_ids=[abc1,abc2]
+
 ### Request Header
 ``` json
 {
