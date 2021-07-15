@@ -9,7 +9,7 @@
 - [[PATCH] 회원정보 수정](https://github.com/TeamB-um/B-umServer/wiki/%5BPATCH%5D-%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
 
 > ## Writings
-- [[GET] 전체 글 조회 -필터링 포함](https://github.com/TeamB-um/B-umServer/wiki/%5BGET%5D-%EC%A0%84%EC%B2%B4-%EA%B8%80-%EC%A1%B0%ED%9A%8C-%ED%95%84%ED%84%B0%EB%A7%81)
+- [[GET] 전체 글 조회 -필터링 포함](https://github.com/TeamB-um/B-umServer/wiki/%5BGET%5D-%EC%A0%84%EC%B2%B4-%EA%B8%80-%EC%A1%B0%ED%9A%8C-(%ED%95%84%ED%84%B0%EB%A7%81))
 - [[GET] 글 상세 조회](https://github.com/TeamB-um/B-umServer/wiki/%5BGET%5D-%EC%83%81%EC%84%B8-%EA%B8%80-%EC%A1%B0%ED%9A%8C)
 - [[GET] 보관함 전체 통계 & 월별 통계](https://github.com/TeamB-um/B-umServer/wiki/%5BGET%5D-%EB%B3%B4%EA%B4%80%ED%95%A8-%EC%A0%84%EC%B2%B4-%ED%86%B5%EA%B3%84-&-%EC%9B%94%EB%B3%84-%ED%86%B5%EA%B3%84)
 - [[POST] 글 작성](https://github.com/TeamB-um/B-umServer/wiki/%5BPOST%5D-%EA%B8%80-%EC%9E%91%EC%84%B1)
