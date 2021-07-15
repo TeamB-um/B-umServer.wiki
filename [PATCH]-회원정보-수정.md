@@ -25,7 +25,7 @@
     "data": {
         "user": {
             "ispush": true,
-            "delperiod": 3
+            "delperiod": 7
         }
     }
 }
