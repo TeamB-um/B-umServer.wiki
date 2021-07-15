@@ -4,12 +4,6 @@
 
 ![](https://github.com/TeamB-um/B-umServer/blob/main/home.JPG)
 
-### Request Header
-``` json
-{
-        "x-auth-token": "eyJhbGciOiJIUzI1NiIsInR5cCI6Ikp"
-}
-```
 
 ### Request body
 ``` json
