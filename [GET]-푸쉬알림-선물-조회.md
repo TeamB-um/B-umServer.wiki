@@ -2,7 +2,7 @@
 |:--------:|:--------:|:--------:|
 | <center>**GET**</center> | <center>/presents</center> | <center>푸쉬알림 선물 조회</center> |
 
-![](https://github.com/TeamB-um/B-umServer/blob/main/write_post.JPG)
+![](https://github.com/TeamB-um/B-umServer/blob/main/pushpresent.JPG)
 
 ### Request Header
 ``` json
