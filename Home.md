@@ -16,9 +16,6 @@
 - [[POST] 글 작성](https://github.com/TeamB-um/B-umServer/wiki/%5BPOST%5D-%EA%B8%80-%EC%9E%91%EC%84%B1)
 - [[DELETE] 글 삭제](https://github.com/TeamB-um/B-umServer/wiki/%5BDELETE%5D-%EA%B8%80-%EC%82%AD%EC%A0%9C)
 
-> ## Trashcans
-- [[GET] 전체 휴지통 조회](https://github.com/TeamB-um/B-umServer/wiki/%5BGET%5D-%EC%A0%84%EC%B2%B4-%ED%9C%B4%EC%A7%80%ED%86%B5-%EC%A1%B0%ED%9A%8C)
-
 > ## Categories
 - [[GET] 전체 카테고리 조회](https://github.com/TeamB-um/B-umServer/wiki/%5BGET%5D-%EC%A0%84%EC%B2%B4-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
 - [[GET] 리워드 반환](https://github.com/TeamB-um/B-umServer/wiki/%5BGET%5D-%EB%A6%AC%EC%9B%8C%EB%93%9C-%EB%B0%98%ED%99%98)
