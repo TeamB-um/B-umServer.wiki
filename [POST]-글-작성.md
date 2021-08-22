@@ -19,9 +19,11 @@
     //글 내용
     "text" : "인간관계2",
     //글이 속한 카테고리 document ID
-    "category_id" : "60eb90cd615269725c7468bc"
+    "category_id" : "60eb90cd615269725c7468bc",
     //true면 보관함, false면 휴지통
-    "iswriting" : true
+    "iswriting" : true,
+    //페이지 배경 색 1~4중 하나 number 형태
+    "paper" : 1
 }
 ```
 
