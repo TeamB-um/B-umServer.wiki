@@ -15,7 +15,6 @@
 ### Respond Body #1 보관함으로 가는 경우 / status : 201
 ``` json
 {
-    {
     "success": true,
     "data": {
         "present": {
