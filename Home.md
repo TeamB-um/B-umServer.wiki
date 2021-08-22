@@ -27,4 +27,4 @@
 - [[GET] 리워드 전체 조회](https://github.com/TeamB-um/B-umServer/wiki/%5BGET%5D-%EB%A6%AC%EC%9B%8C%EB%93%9C-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
 
 > ## Presents
-- [[GET] 푸쉬알림 선물 조회](
+- [[GET] 푸쉬알림 선물 조회](https://github.com/TeamB-um/B-umServer/wiki/aaa)
