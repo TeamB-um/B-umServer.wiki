@@ -10,8 +10,7 @@
 {
 	//user 식별을 위한 디바이스 ID
 	"device_id":"abc123",
-        //push 알림을 위해서 준 device token 
-        "devicetoken":"abc123"
+       
 }
 ```
 
