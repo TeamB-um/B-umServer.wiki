@@ -4,7 +4,7 @@
 
 ![](https://github.com/TeamB-um/B-umServer/blob/main/write_1.JPG)
 
-### url 방식 /writings?start_date=2021-07-15&end_date=2021-07-16&category_ids=[abc1,abc2]
+### url 방식 /writings?start_date=2021-07-15&end_date=2021-07-16&category_ids=abc1
 
 ### Request Header
 ``` json
@@ -16,6 +16,8 @@
 ### Request Query
 - start_date, end_date : 글 작성 기간 필터
 - category_ids : 글 카테고리 필터
+- page : 페이지네이션에서 페이지
+- offset: 한 페이지에서 기본으로 들어가는 글 개수, 안주면 default 10
 
 ### Respond Body status : 200
 ``` json
@@ -51,8 +53,8 @@
                
             },
 	    //조회한 글이 작성된 날짜
-            "created_date": "2021-07-12T09:56:41.926Z"
-         
+            "created_date": "2021-07-12T09:56:41.926Z",
+             "paper" :1
         },
         {
 	    //조회한 글의 document ID
@@ -79,10 +81,12 @@
             },
 	    //조회한 글이 작성된 날짜
             "created_date": "2021-07-12T09:56:41.926Z",
+            "paper" :1
       
         }
         
     ]
+    count : 4 //해당 필터를 거친 뒤 전체 글 개수
   }
 }
 ```
