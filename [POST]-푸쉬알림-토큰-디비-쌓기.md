@@ -1,6 +1,6 @@
 |  <center>메소드</center> |  <center>경로</center> |  <center> 설명 </center> |
 |:--------:|:--------:|:--------:|
-| <center>**POST**</center> | <center>/users</center> | <center>회원가입/로그인</center> |
+| <center>**POST**</center> | <center>/pushtokens</center> | <center>푸쉬알림 토큰 디비</center> |
 
 
 
