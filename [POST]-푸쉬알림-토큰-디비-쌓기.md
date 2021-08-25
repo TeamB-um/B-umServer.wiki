@@ -1,0 +1,21 @@
+|  <center>메소드</center> |  <center>경로</center> |  <center> 설명 </center> |
+|:--------:|:--------:|:--------:|
+| <center>**POST**</center> | <center>/users</center> | <center>회원가입/로그인</center> |
+
+
+
+### Request body
+``` json
+{
+	//fcm에서 발급한 디바이스 토큰
+	"pushtoken":"abc123",
+       
+}
+```
+
+### Respond Body #1 앱 첫 접속 시 status : 201
+``` json
+{
+    "success": true,
+}
+```
