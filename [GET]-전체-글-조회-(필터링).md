@@ -4,7 +4,7 @@
 
 ![](https://github.com/TeamB-um/B-umServer/blob/main/write_1.JPG)
 
-### url 방식 /writings?start_date=2021-07-15&end_date=2021-07-16&category_ids=abc1
+### url 방식 /writings?start_date=2021-07-15&end_date=2021-07-16&category_ids=abc1&page=1&offset=9
 
 ### Request Header
 ``` json
@@ -18,6 +18,7 @@
 - category_ids : 글 카테고리 필터
 - page : 페이지네이션에서 페이지
 - offset: 한 페이지에서 기본으로 들어가는 글 개수, 안주면 default 10
+- 결과값에 있는 writing, count(필터를 거친 후 글 전체 개수)
 
 ### Respond Body status : 200
 ``` json
