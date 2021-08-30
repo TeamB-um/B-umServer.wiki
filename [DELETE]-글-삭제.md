@@ -14,6 +14,7 @@
 ### Request Query
 - ids : 삭제하고자 하는 wiritng의 id 배열
 
+### URL 쿼리문
 ### /writings?ids=[abc1,ac2]&start_date=2021-07-15&end_date=2021-07-16&category_ids=abc1&page=1&offset=9
 
 
